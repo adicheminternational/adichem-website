@@ -1,0 +1,25 @@
+.content-page {
+  padding: clamp(3rem, 6vw, 5rem) 0;
+  background: var(--color-surface);
+}
+
+.content-page__shell {
+  width: min(100% - 2.5rem, 46rem);
+  margin-inline: auto;
+}
+
+.content-page__shell--mobile {
+  width: min(100% - 1.5rem, 46rem);
+}
+
+.content-page h1 {
+  color: var(--color-forest);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin-bottom: 1rem;
+}
+
+.content-page p {
+  color: var(--color-ink-muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}

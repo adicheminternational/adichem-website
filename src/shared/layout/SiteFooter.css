@@ -1,0 +1,70 @@
+.site-footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-7) 1.25rem var(--space-6);
+  color: var(--color-forest);
+}
+
+.site-footer__grid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.site-footer h3 {
+  margin-bottom: var(--space-4);
+  font-size: 1rem;
+}
+
+.site-footer a:hover {
+  color: var(--color-gold-hover);
+}
+
+.site-footer p,
+.site-footer li {
+  color: var(--color-ink-muted);
+  font-size: 0.92rem;
+  margin-bottom: 0.65rem;
+}
+
+.site-footer__company {
+  color: var(--color-forest) !important;
+  font-weight: 700;
+}
+
+.site-footer__contact-list {
+  margin-top: var(--space-4);
+}
+
+.site-footer__bottom {
+  max-width: var(--max-width);
+  margin: var(--space-7) auto 0;
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.site-footer__payments {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: var(--space-4);
+}
+
+.site-footer__payment {
+  display: block;
+  height: 1.85rem;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+}
